@@ -1,0 +1,136 @@
+/* ================================
+   GLOBAL RESET
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+}
+
+/* ================================
+   MAIN CALCULATOR CONTAINER
+================================ */
+#root {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 380px;
+    padding: 25px;
+    background: #1f2937;
+    border: 1px solid #a855f7;
+    border-radius: 25px;
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.25);
+}
+
+/* ================================
+   TITLE
+================================ */
+h1 {
+    text-align: center;
+    color: #a855f7;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    color: #9ca3af;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* ================================
+   CALCULATOR DISPLAY
+================================ */
+.showbox {
+    width: 100%;
+    min-height: 85px;
+    background: #111827;
+    border: 1px solid #a855f7;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+    overflow: hidden;
+}
+
+/* ================================
+   BUTTON CONTAINER
+================================ */
+.nofullbox {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nobox {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* ================================
+   CALCULATOR BUTTONS
+================================ */
+button {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border: 1px solid #a855f7;
+    border-radius: 50%;
+    background: #111827;
+    color: #c084fc;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #581c87;
+    color: white;
+    transform: scale(1.05);
+}
+
+button:active {
+    background: #a855f7;
+    transform: scale(0.95);
+}
+
+/* ================================
+   MOBILE RESPONSIVENESS
+================================ */
+@media (max-width: 400px) {
+    .calculator {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    button {
+        font-size: 21px;
+    }
+
+    .showbox {
+        font-size: 30px;
+    }
+}
